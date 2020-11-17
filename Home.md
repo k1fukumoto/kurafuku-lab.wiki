@@ -1,1 +1,1 @@
-Welcome to the kurafuku-lab wiki!
+## [[Create a Group and a User|create_group_and_user]]
